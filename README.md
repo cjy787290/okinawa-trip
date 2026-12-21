@@ -4,7 +4,7 @@
 
 入口為 `index.html`。本資料夾可直接部署為靜態網站。
 
-Google 地圖：開啟「旅行資訊 → 設定 Google 地圖」，輸入自己的 Maps JavaScript API 瀏覽器金鑰。未設定時使用預覽底圖。上傳版本未內嵌原本的預設金鑰。
+公開網站：https://cjy787290.github.io/okinawa-trip/ 。開啟頁面會自動載入 Google 地圖，使用限制來源網站與 Maps JavaScript API 的瀏覽器金鑰。連線或驗證失敗時顯示預覽底圖。可透過「設定 Google 地圖」輸入其他金鑰。
 
 交通時間與費用沿用旅行筆記，尚未重新查核；座標與連線僅供行程參考。
 

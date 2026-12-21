@@ -146,8 +146,8 @@ async function activateGoogle(key){
 $('#map-settings').onclick=()=>{ $('#settings-dialog').showModal(); };
 $('#google-settings').onsubmit=async e=>{e.preventDefault();const key=$('#google-key').value.trim();if(!key)return;$('#activate-google').disabled=true;$('#settings-status').textContent='正在載入…';try{await activateGoogle(key);try{if($('#remember-key').checked)localStorage.setItem('okinawa-google-maps-key',key);else localStorage.removeItem('okinawa-google-maps-key');}catch{}$('#settings-status').textContent='';$('#settings-dialog').close();}catch(error){previewMap();$('#settings-status').textContent=error.message;}finally{$('#activate-google').disabled=false;}};
 $('#use-preview').onclick=()=>{try{localStorage.removeItem('okinawa-google-maps-key');}catch{}previewMap();$('#settings-dialog').close();};
-// Enter a browser Maps key through the map settings dialog.
-const configuredMapsKey='';
+// Browser Maps key restricted to the published website and local preview origin.
+const configuredMapsKey='AIzaSyCIovoIpTVkXmjN1glnKG4DIuW5nCRFgpE';
 setupMobileSheet();initMap();renderDay();syncResponsiveMap();
 let rememberedMapsKey='';
 try{rememberedMapsKey=localStorage.getItem('okinawa-google-maps-key')||'';}catch{}
